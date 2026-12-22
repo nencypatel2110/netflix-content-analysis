@@ -24,5 +24,3 @@ Python, Pandas, Matplotlib, Seaborn
 pip install pandas matplotlib seaborn
 python netflix_analysis.py
 
-## Internship
-Completed as part of the Data Analyst Internship at SAM AI Technologies.
